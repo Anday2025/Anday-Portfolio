@@ -128,7 +128,7 @@ const translations = {
     'cleanplan-note':
       'Applikasjonen er under videre utvikling. Beskrivelsen gjelder funksjonaliteten jeg har arbeidet med, og innebærer ikke at alle funksjoner er ferdigstilt.',
     'portraitalt': 'Portrett av Anday Semere i mørk dressjakke og hvit skjorte.',
-    'heroSubtitle': 'Dataingeniør | Azure og IT-drift',
+    'heroSubtitle': 'Dataingeniør | Systemutvikling | Azure og IT-drift',
     'heroDescription':
       'Motivert for å utvikle meg innen skyteknologi, IT-infrastruktur og sikker drift.',
     'homeStorage':
@@ -273,7 +273,7 @@ const translations = {
       'The application is under ongoing development. This description covers functionality I have worked on and does not imply that every feature is complete.',
     'portraitalt':
       'Portrait of Anday Semere wearing a dark suit jacket and a white shirt.',
-    'heroSubtitle': 'Computer Engineer | Azure & IT Operations',
+    'heroSubtitle': 'Computer Engineer | Software development | Azure & IT Operations',
     'heroDescription':
       'Motivated to develop my skills in cloud technology, IT infrastructure and secure IT operations.',
     'homeStorage':
