@@ -92,13 +92,6 @@ Anday-Portfolio/
             └── anday.webp
 ```
 
-## Lokal kjøring
-
-Nettsiden kan kjøres lokalt med en enkel statisk webserver.
-
-Åpne `Anday-Portfolio/index.html` via en lokal utviklingsserver for å teste nettsiden i nettleseren.
-
-Ingen installasjon av backend eller database er nødvendig.
 
 ## Kontakt
 
