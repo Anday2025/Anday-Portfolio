@@ -1,14 +1,14 @@
 # Anday Portfolio
 
-**Personlig porteføljenettside med fokus på IT-drift, Microsoft Azure, IT-infrastruktur og informasjonssikkerhet.**
+**Personlig porteføljenettside med fokus på systemutvikling, dataplattformer, Microsoft Azure og informasjonssikkerhet.**
 
 ## Om prosjektet
 
-Dette repositoryet inneholder min personlige porteføljenettside, utviklet for å presentere min utdanning, faglige interesser og praktiske IT-prosjekter.
+Dette repositoryet inneholder min personlige porteføljenettside, utviklet for å presentere min utdanning, faglige interesser og praktiske prosjekter.
 
 Jeg har en bachelor i dataingeniørfag fra Høgskulen på Vestlandet (HVL), har bestått Microsoft Azure Fundamentals (AZ-900) og arbeider videre mot Azure Administrator (AZ-104).
 
-Målet mitt er å utvikle kompetanse innen IT-drift, serveradministrasjon, skyteknologi og sikkerhet, med en langsiktig karriereretning innen Cloud Engineering.
+Målet mitt er å utvikle kompetanse innen skyteknologi, dataplattformer, systemutvikling og sikkerhet, med en langsiktig karriereretning innen Cloud & Data Engineering.
 
 ## Teknologier
 
@@ -102,9 +102,9 @@ Ingen installasjon av backend eller database er nødvendig.
 
 ## Kontakt
 
+- **Portefølje:** https://github.io
 - **GitHub:** https://github.com/Anday2025
 - **LinkedIn:** https://www.linkedin.com/in/anday-semere-berhe/
-- **E-post:** andaysemere568@yahoo.com
 
 ---
 
