@@ -102,7 +102,7 @@ Ingen installasjon av backend eller database er nødvendig.
 
 ## Kontakt
 
-- **Portefølje:** https://github.io
+- **Portefølje:** https://anday2025.github.io/Anday-Portfolio/
 - **GitHub:** https://github.com/Anday2025
 - **LinkedIn:** https://www.linkedin.com/in/anday-semere-berhe/
 
