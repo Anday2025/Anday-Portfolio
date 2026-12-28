@@ -32,8 +32,8 @@ const translations = {
     'portrait': 'Plass til personlig portrett',
     'skilltitle':
       'Fagområder jeg utvikler meg innen',
-    'skillOperations': 'IT-drift',
-    'skillInfrastructure': 'IT-infrastruktur',
+    'skillOperations': 'Systemutvikling & DevOps',
+    'skillInfrastructure': 'Databaser & SQL',
     'skillAzure': 'Microsoft Azure',
     'skillSecurity': 'IT-sikkerhet',
     'skillintro': 'Teknologier og verktøy jeg bruker og utvikler meg videre i.',
@@ -128,15 +128,15 @@ const translations = {
     'cleanplan-note':
       'Applikasjonen er under videre utvikling. Beskrivelsen gjelder funksjonaliteten jeg har arbeidet med, og innebærer ikke at alle funksjoner er ferdigstilt.',
     'portraitalt': 'Portrett av Anday Semere i mørk dressjakke og hvit skjorte.',
-    'heroSubtitle': 'Dataingeniør | Systemutvikling | Azure og IT-drift',
+    'heroSubtitle': 'Dataingeniør | Systemutvikling | Azure og Dataplattform',
     'heroDescription':
-      'Motivert for å utvikle meg innen skyteknologi, IT-infrastruktur og sikker drift.',
+      'Motivert for å utvikle sikre og skalerbare skyløsninger, dataplattformer og automatisert drift.',
     'homeStorage':
       'Privat Blob-lagring med Entra ID, RBAC, overvåking og kostnadskontroll.',
     'homeBicep': 'Azure-ressurser definert og administrert med Bicep og Azure CLI.',
     'homeCleanPlan': 'Administrasjon av eiendommer, oppgaver, brukere og tilganger.',
     'homeAbout':
-      'Jeg har en bachelor i dataingeniørfag fra Høgskulen på Vestlandet og en sterk interesse for IT-drift, serveradministrasjon, Microsoft Azure og informasjonssikkerhet.',
+      'Jeg har en bachelor i dataingeniørfag fra Høgskulen på Vestlandet og en sterk interesse for Microsoft Azure, dataplattformer, systemutvikling og informasjonssikkerhet.',
     'homeCertification': 'AZ-900 fullført · arbeider mot AZ-104.',
     'homeExperience': 'Praktisk erfaring fra egne Azure- og utviklingsprosjekter.',
     'homeHealthcare': '11 år i helsevesenet.',
@@ -174,8 +174,8 @@ const translations = {
     'portrait': 'Space for a personal portrait',
     'skilltitle':
       "Areas I'm Developing My Skills In",
-    'skillOperations': 'IT Operations',
-    'skillInfrastructure': 'IT Infrastructure',
+    'skillOperations': 'Software Development & DevOps',
+    'skillInfrastructure': 'Databases & SQL',
     'skillAzure': 'Microsoft Azure',
     'skillSecurity': 'IT Security',
     'skillintro': 'Technologies and tools I use and continue to learn.',
@@ -273,15 +273,15 @@ const translations = {
       'The application is under ongoing development. This description covers functionality I have worked on and does not imply that every feature is complete.',
     'portraitalt':
       'Portrait of Anday Semere wearing a dark suit jacket and a white shirt.',
-    'heroSubtitle': 'Computer Engineer | Software development | Azure & IT Operations',
+    'heroSubtitle': 'Computer Engineer | Software Development | Azure & Data Platforms',
     'heroDescription':
-      'Motivated to develop my skills in cloud technology, IT infrastructure and secure IT operations.',
+      'Motivated to develop secure and scalable cloud solutions, data platforms and automated operations.',
     'homeStorage':
       'Private Blob storage with Entra ID, RBAC, monitoring and cost control.',
     'homeBicep': 'Azure resources defined and managed using Bicep and Azure CLI.',
     'homeCleanPlan': 'Management of properties, tasks, users and access.',
     'homeAbout':
-      "I hold a bachelor's degree in Computer Engineering from Western Norway University of Applied Sciences and have a strong interest in IT operations, server administration, Microsoft Azure, and information security.",
+      "I hold a bachelor's degree in Computer Engineering from Western Norway University of Applied Sciences and have a strong interest in Microsoft Azure, data platforms, software development, and information security.",
     'homeCertification': 'AZ-900 completed · working towards AZ-104.',
     'homeExperience': 'Hands-on experience from personal Azure and development projects.',
     'homeHealthcare': '11 years in healthcare.',
